@@ -4,7 +4,7 @@ function redirectWebpage() {
 
     if (nowLocation == "/contact/contact.html") redirect = "https://lupusrain.work/contact/contact";
 
-    window.location.replace(redirectUrl);
+    window.location.replace(redirect);
 }
 
 redirectWebpage();
